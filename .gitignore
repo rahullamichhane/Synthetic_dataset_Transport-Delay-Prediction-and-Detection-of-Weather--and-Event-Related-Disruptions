@@ -1,1 +1,19 @@
 .DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Regenerable data caches (re-downloaded by src/data_real.py)
+data/raw/
+data/processed/
+# Trained Machine Learning Models
+output/models/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+.DS_Store
+
+# Machine Learning model files
+models/*.pkl
+output/models/*.pkl

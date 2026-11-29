@@ -1,0 +1,7 @@
+metric,value
+records,100316
+delayed_records,51810
+delayed_rate,0.5165
+date_start,2024-01-01 00:01:00
+date_end,2024-12-31 23:39:00
+n_route_ids,296

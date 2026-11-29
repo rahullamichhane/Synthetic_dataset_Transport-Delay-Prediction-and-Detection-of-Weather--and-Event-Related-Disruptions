@@ -1,0 +1,4 @@
+route_type,size,delayed_rate
+bus,59643,0.6924
+streetcar,14206,0.6148
+subway,26467,0.0673
